@@ -1,0 +1,31 @@
+Date,Customer,Product,Region,Quantity,Amount
+2026-01-01,ABC Motors,Brake Pad,Karachi,10,25000
+2026-01-02,XYZ Traders,Chain Set,Lahore,5,20000
+2026-01-03,Alpha Autos,Helmet,Islamabad,8,32000
+2026-01-04,Prime Bikes,Engine Oil,Faisalabad,15,15000
+2026-01-05,Speed Motors,Spark Plug,Karachi,20,18000
+2026-01-06,Urban Riders,Brake Pad,Lahore,12,30000
+2026-01-07,City Wheels,Tyre,Islamabad,6,60000
+2026-01-08,ABC Motors,Chain Set,Karachi,7,28000
+2026-01-09,XYZ Traders,Helmet,Lahore,10,40000
+2026-01-10,Alpha Autos,Brake Pad,Karachi,9,22500
+2026-01-11,Prime Bikes,Tyre,Faisalabad,4,40000
+2026-01-12,Speed Motors,Engine Oil,Islamabad,25,25000
+2026-01-13,Urban Riders,Spark Plug,Karachi,30,27000
+2026-01-14,City Wheels,Brake Pad,Lahore,14,35000
+2026-01-15,ABC Motors,Helmet,Islamabad,6,24000
+2026-01-16,XYZ Traders,Tyre,Karachi,3,30000
+2026-01-17,Alpha Autos,Chain Set,Faisalabad,11,44000
+2026-01-18,Prime Bikes,Spark Plug,Lahore,18,16200
+2026-01-19,Speed Motors,Brake Pad,Karachi,13,32500
+2026-01-20,Urban Riders,Helmet,Islamabad,7,28000
+2026-01-21,City Wheels,Engine Oil,Lahore,22,22000
+2026-01-22,ABC Motors,Tyre,Faisalabad,5,50000
+2026-01-23,XYZ Traders,Brake Pad,Karachi,16,40000
+2026-01-24,Alpha Autos,Spark Plug,Lahore,19,17100
+2026-01-25,Prime Bikes,Helmet,Islamabad,9,36000
+2026-01-26,Speed Motors,Chain Set,Karachi,8,32000
+2026-01-27,Urban Riders,Tyre,Lahore,4,40000
+2026-01-28,City Wheels,Brake Pad,Karachi,15,37500
+2026-01-29,ABC Motors,Engine Oil,Lahore,30,30000
+2026-01-30,XYZ Traders,Spark Plug,Islamabad,25,22500

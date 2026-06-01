@@ -1,0 +1,50 @@
+# =========================
+# CORE LANGCHAIN / AGENT STACK
+# =========================
+langchain>=0.2.10
+langchain-core>=0.2.30
+langchain-community>=0.2.10
+langchain-openai>=0.1.17
+langgraph>=0.2.25
+
+# =========================
+# LLM PROVIDER
+# =========================
+openai>=1.40.0
+
+# =========================
+# UI LAYER
+# =========================
+gradio>=4.44.0
+
+# =========================
+# DATA PROCESSING
+# =========================
+pandas>=2.2.0
+numpy>=1.26.0
+
+# =========================
+# HTTP / API CALLS
+# =========================
+requests>=2.32.0
+
+# =========================
+# EXTERNAL SEARCH TOOL (TAVILY)
+# =========================
+tavily-python>=0.3.0
+
+# =========================
+# OPTIONAL (GOOD FOR PRODUCTION)
+# =========================
+
+# dotenv support (API key management via .env)
+python-dotenv>=1.0.1
+
+# logging & tracing (optional observability)
+loguru>=0.7.2
+
+# =========================
+# DEV / DEBUGGING (OPTIONAL)
+# =========================
+ipython>=8.26.0
+jupyterlab>=4.2.0
